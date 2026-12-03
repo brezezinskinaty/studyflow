@@ -44,3 +44,5 @@ example
 
 .env
 google-services.json
+
+dist

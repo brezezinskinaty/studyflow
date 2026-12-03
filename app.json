@@ -1,4 +1,4 @@
-{
+﻿{
   "expo": {
     "name": "studyflow",
     "slug": "studyflow",
@@ -17,10 +17,14 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.nataliadidone.studyflow"
     },
     "web": {
-      "output": "server",
+      "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
@@ -36,8 +40,8 @@
       [
         "expo-image-picker",
         {
-          "photosPermission": "O StudyFlow acessa suas fotos para anexar imagens Ã s matÃ©rias.",
-          "cameraPermission": "O StudyFlow usa a cÃ¢mera para fotografar anotaÃ§Ãµes e materiais."
+          "photosPermission": "O StudyFlow acessa suas fotos para anexar imagens ÃƒÂ s matÃƒÂ©rias.",
+          "cameraPermission": "O StudyFlow usa a cÃƒÂ¢mera para fotografar anotaÃƒÂ§ÃƒÂµes e materiais."
         }
       ],
       "@react-native-community/datetimepicker"
@@ -45,6 +49,18 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "dff5d427-7ad3-4ff9-a524-405d7accf39b"
+      }
+    },
+    "owner": "nataliadidone"
   }
 }
+
